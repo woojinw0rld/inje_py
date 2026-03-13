@@ -1,0 +1,22 @@
+﻿빌드 시작: 2025-03-17 오후 3:13:14
+     1>2 노드의 "E:\SkkEducation\Study-Lang\Python\두근두근 파이썬-강의\두근두근파이썬_개정판_강의자용2\ver.2 sources\chap01\문자열배열\2차원배열-C Pointer정복 p.126\2DArray-VS2013-ASLR해제 - 복사본\2DArray.vcxproj" 프로젝트(Build 대상)입니다.
+     1>ClCompile:
+         C:\Program Files (x86)\Microsoft Visual Studio 12.0\VC\bin\x86_amd64\CL.exe /c /Zi /nologo /W3 /WX- /sdl /Od /D _DEBUG /D _CONSOLE /D _UNICODE /D UNICODE /Gm /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Fo"x64\Debug\\" /Fd"x64\Debug\vc120.pdb" /Gd /TP /errorReport:prompt "소스.cpp"
+         소스.cpp
+     1>소스.cpp(10): warning C4313: 'printf'  : 서식 문자열의 '%X'이(가) 인수 3('int *' 형식)과(와) 충돌합니다.
+     1>소스.cpp(11): warning C4313: 'printf'  : 서식 문자열의 '%X'이(가) 인수 1('int *' 형식)과(와) 충돌합니다.
+     1>소스.cpp(12): warning C4313: 'printf'  : 서식 문자열의 '%X'이(가) 인수 1('int *' 형식)과(와) 충돌합니다.
+     1>소스.cpp(13): warning C4313: 'printf'  : 서식 문자열의 '%X'이(가) 인수 1('int *' 형식)과(와) 충돌합니다.
+     1>소스.cpp(14): warning C4313: 'printf'  : 서식 문자열의 '%X'이(가) 인수 1('int *' 형식)과(와) 충돌합니다.
+     1>소스.cpp(16): warning C4313: 'printf'  : 서식 문자열의 '%X'이(가) 인수 1('int (*)[3]' 형식)과(와) 충돌합니다.
+     1>소스.cpp(16): warning C4313: 'printf'  : 서식 문자열의 '%X'이(가) 인수 2('int *' 형식)과(와) 충돌합니다.
+     1>소스.cpp(17): warning C4313: 'printf'  : 서식 문자열의 '%X'이(가) 인수 1('int (*)[3]' 형식)과(와) 충돌합니다.
+     1>소스.cpp(17): warning C4313: 'printf'  : 서식 문자열의 '%X'이(가) 인수 2('int *' 형식)과(와) 충돌합니다.
+       Link:
+         C:\Program Files (x86)\Microsoft Visual Studio 12.0\VC\bin\x86_amd64\link.exe /ERRORREPORT:PROMPT /OUT:"E:\SkkEducation\Study-Lang\Python\두근두근 파이썬-강의\두근두근파이썬_개정판_강의자용2\ver.2 sources\chap01\문자열배열\2차원배열-C Pointer정복 p.126\2DArray-VS2013-ASLR해제 - 복사본\x64\Debug\2DArray.exe" /INCREMENTAL /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"E:\SkkEducation\Study-Lang\Python\두근두근 파이썬-강의\두근두근파이썬_개정판_강의자용2\ver.2 sources\chap01\문자열배열\2차원배열-C Pointer정복 p.126\2DArray-VS2013-ASLR해제 - 복사본\x64\Debug\2DArray.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE:NO /NXCOMPAT /IMPLIB:"E:\SkkEducation\Study-Lang\Python\두근두근 파이썬-강의\두근두근파이썬_개정판_강의자용2\ver.2 sources\chap01\문자열배열\2차원배열-C Pointer정복 p.126\2DArray-VS2013-ASLR해제 - 복사본\x64\Debug\2DArray.lib" /MACHINE:X64 "x64\Debug\소스.obj"
+         2DArray.vcxproj -> E:\SkkEducation\Study-Lang\Python\두근두근 파이썬-강의\두근두근파이썬_개정판_강의자용2\ver.2 sources\chap01\문자열배열\2차원배열-C Pointer정복 p.126\2DArray-VS2013-ASLR해제 - 복사본\x64\Debug\2DArray.exe
+     1>"E:\SkkEducation\Study-Lang\Python\두근두근 파이썬-강의\두근두근파이썬_개정판_강의자용2\ver.2 sources\chap01\문자열배열\2차원배열-C Pointer정복 p.126\2DArray-VS2013-ASLR해제 - 복사본\2DArray.vcxproj" 프로젝트를 빌드했습니다(Build 대상).
+
+빌드했습니다.
+
+경과 시간: 00:00:01.02

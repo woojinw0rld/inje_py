@@ -1,0 +1,3 @@
+﻿  소스.cpp
+E:\SkkEducation\Study-Lang\Python\두근두근 파이썬-강의\두근두근파이썬_개정판_강의자용2\기타강의자료\문자열배열\StringArray-C-실습과제결과\소스.cpp(54,10): warning C4778: 'printf' : 서식 문자열 '%\n'이(가) 종결되지 않았습니다.
+  StringArray.vcxproj -> E:\SkkEducation\Study-Lang\Python\두근두근 파이썬-강의\두근두근파이썬_개정판_강의자용2\기타강의자료\문자열배열\StringArray-C-실습과제결과\Debug\StringArray.exe
